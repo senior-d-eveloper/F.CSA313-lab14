@@ -1,0 +1,10 @@
+Өгөгдлийн мөрийн тоо: 20
+  Мөр 7: email=kenji.morita@example.jp — нөөцлөгдсөн (example.*) домэйн биш
+  Мөр 10: email=noah.fischer@example.de — нөөцлөгдсөн (example.*) домэйн биш
+  Мөр 11: email=priya.nair@example.in — нөөцлөгдсөн (example.*) домэйн биш
+  Мөр 13: email=lucas.martin@example.fr — нөөцлөгдсөн (example.*) домэйн биш
+  Мөр 14: email=mia.jensen@example.dk — нөөцлөгдсөн (example.*) домэйн биш
+  Мөр 17: email=sofia.rossi@example.it — нөөцлөгдсөн (example.*) домэйн биш
+  Мөр 19: email=chloe.wilson@example.au — нөөцлөгдсөн (example.*) домэйн биш
+  Мөр 20: email=mateo.garcia@example.es — нөөцлөгдсөн (example.*) домэйн биш
+Нийт асуудал: 8

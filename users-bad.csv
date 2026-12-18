@@ -1,0 +1,10 @@
+name,email,age,country,role
+Тэмүүлэн Ганбаатар,temuulen.g@example.com,28,Mongolia,developer
+Сарнай Должин,sarnai.d@example.com,200,Mongolia,qa_engineer
+Liam Carter,liam.carter.example.org,41,Canada,manager
+,ana.souza@example.net,25,Brazil,designer
+Хулан Мөнхбат,khulan.m@example.com,-3,Mongolia,analyst
+Kenji Morita,TEMUULEN.G@example.com,37,Japan,developer
+Elena Petrova,elena.p@example.com,abc,,qa_engineer
+Батзориг Эрдэнэ,batzorig@@example.com,45,Mongolia,manager
+Noah Fischer,noah.f@example.de,0,Germany,
