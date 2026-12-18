@@ -53,9 +53,12 @@ def test_email_test_domain_uppercase_rejected():
     assert is_valid_email("A@TEST.COM") is False
 
 
-def test_email_domain_starting_with_dot_rejected():
-    # Домэйний нэр хоосон ('.com') бол хүчингүй гэж үзэв
-    assert is_valid_email("a@.com") is False
+def test_email_domain_starting_with_dot_follows_literal_spec():
+    # ЗАСВАР (оюутны шийдвэр): спецификаци тодорхойгүй. Дүрэм 2 зөвхөн "'@'-ийн дараа
+    # дор хаяж нэг '.'" гэдэг — 'a@.com' үүнийг хангана. Толинд байхгүй дүрэм
+    # (домэйний шошго хоосон биш) зохиохгүйн тулд спецификацийн ҮСГЭН тайлбарыг сонгов.
+    # Тодруулах асуулт README-д.
+    assert is_valid_email("a@.com") is True
 
 
 def test_email_other_domain_containing_test_accepted():

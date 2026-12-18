@@ -1,0 +1,50 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/user/F.CSA313-lab14/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/user/F.CSA313-lab14
+configfile: pyproject.toml
+collecting ... collected 10 items
+
+tests_ai_code_only/test_validators_code_only.py::test_email_with_at_is_valid PASSED [ 10%]
+tests_ai_code_only/test_validators_code_only.py::test_email_without_at_is_invalid PASSED [ 20%]
+tests_ai_code_only/test_validators_code_only.py::test_email_test_com_is_invalid PASSED [ 30%]
+tests_ai_code_only/test_validators_code_only.py::test_email_only_at_sign_is_valid FAILED [ 40%]
+tests_ai_code_only/test_validators_code_only.py::test_email_without_dot_is_valid FAILED [ 50%]
+tests_ai_code_only/test_validators_code_only.py::test_email_uppercase_test_com_is_valid FAILED [ 60%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[short1-weak] PASSED [ 70%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[abcdefgh-medium] PASSED [ 80%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[12345678-medium] PASSED [ 90%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[abcd1234-strong] PASSED [100%]
+
+=================================== FAILURES ===================================
+_______________________ test_email_only_at_sign_is_valid _______________________
+
+    def test_email_only_at_sign_is_valid():
+        # Код зөвхөн '@' байгаа эсэхийг шалгадаг тул True
+>       assert is_valid_email("@") is True
+E       AssertionError: assert False is True
+E        +  where False = is_valid_email('@')
+
+tests_ai_code_only/test_validators_code_only.py:25: AssertionError
+_______________________ test_email_without_dot_is_valid ________________________
+
+    def test_email_without_dot_is_valid():
+>       assert is_valid_email("user@localhost") is True
+E       AssertionError: assert False is True
+E        +  where False = is_valid_email('user@localhost')
+
+tests_ai_code_only/test_validators_code_only.py:29: AssertionError
+____________________ test_email_uppercase_test_com_is_valid ____________________
+
+    def test_email_uppercase_test_com_is_valid():
+        # endswith("@test.com") нь том үсэгт тохирохгүй
+>       assert is_valid_email("USER@TEST.COM") is True
+E       AssertionError: assert False is True
+E        +  where False = is_valid_email('USER@TEST.COM')
+
+tests_ai_code_only/test_validators_code_only.py:34: AssertionError
+=========================== short test summary info ============================
+FAILED tests_ai_code_only/test_validators_code_only.py::test_email_only_at_sign_is_valid
+FAILED tests_ai_code_only/test_validators_code_only.py::test_email_without_dot_is_valid
+FAILED tests_ai_code_only/test_validators_code_only.py::test_email_uppercase_test_com_is_valid
+========================= 3 failed, 7 passed in 0.03s ==========================
