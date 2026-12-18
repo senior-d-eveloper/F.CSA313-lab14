@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /home/user/F.CSA313-lab14/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/user/F.CSA313-lab14
+configfile: pyproject.toml
+collecting ... collected 10 items
+
+tests_ai_code_only/test_validators_code_only.py::test_email_with_at_is_valid PASSED [ 10%]
+tests_ai_code_only/test_validators_code_only.py::test_email_without_at_is_invalid PASSED [ 20%]
+tests_ai_code_only/test_validators_code_only.py::test_email_test_com_is_invalid PASSED [ 30%]
+tests_ai_code_only/test_validators_code_only.py::test_email_only_at_sign_is_valid PASSED [ 40%]
+tests_ai_code_only/test_validators_code_only.py::test_email_without_dot_is_valid PASSED [ 50%]
+tests_ai_code_only/test_validators_code_only.py::test_email_uppercase_test_com_is_valid PASSED [ 60%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[short1-weak] PASSED [ 70%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[abcdefgh-medium] PASSED [ 80%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[12345678-medium] PASSED [ 90%]
+tests_ai_code_only/test_validators_code_only.py::test_password_strength[abcd1234-strong] PASSED [100%]
+
+============================== 10 passed in 0.03s ==============================
